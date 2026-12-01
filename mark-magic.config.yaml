@@ -8,13 +8,12 @@ tasks:
       name: '@mark-magic/plugin-epub'
       config:
         path: ./dist/epub/珀耳塞福涅的华尔兹.epub
-        metadata:
-          id: 珀耳塞福涅的华尔兹
-          title: 珀耳塞福涅的华尔兹
-          creator: ErinPtah
-          publisher: rxliuli
-          language: zh-CN
-          cover: ./books/assets/cover.jpeg
+        id: persephone-s-waltz
+        title: 珀耳塞福涅的华尔兹
+        creator: ErinPtah
+        publisher: rxliuli
+        language: zh-CN
+        cover: ./books/assets/cover.jpeg
   - name: docs
     input:
       name: '@mark-magic/plugin-local'
@@ -24,12 +23,16 @@ tasks:
       name: '@mark-magic/plugin-docs'
       config:
         name: 珀耳塞福涅的华尔兹
+        description: 小焰在无数次的失败轮回中越发绝望…… 绑架小圆并将她锁在地下室，直到魔女之夜结束，这听起来并不疯狂。
+        lang: zh-CN
+        sitemap:
+          hostname: https://persephone-s-waltz.liuli.moe
         path: ./dist/docs/
         public: ./static/
         logo: /logo.jpeg
         nav:
           - text: GitHub
-            link: https://github.com/liuli-moe/persephone-s-waltz.git
+            link: https://github.com/liuli-moe/persephone-s-waltz
         giscus:
           repo: liuli-moe/persephone-s-waltz
           repoId: R_kgDOIxmT8Q
@@ -39,7 +42,7 @@ tasks:
           reactionsEnabled: '1'
           emitMetadata: '0'
           inputPosition: bottom
-          theme: dark
+          theme: preferred_color_scheme
           lang: zh-CN
           crossorigin: anonymous
         gtag: G-YQC4Q53RM3
